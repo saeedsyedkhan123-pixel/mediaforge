@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.cobalt-cache/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+cobalt-main/
+pot-provider/server/node_modules/
+pot-provider/server/tsconfig.tsbuildinfo
+AGENTS.md
+CLAUDE.md
+pot-provider/.git-disabled/
